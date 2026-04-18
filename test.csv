@@ -1,0 +1,4 @@
+numero_facture,client,email,montant,date_echeance,statut
+FAC-001,Jean Dupont,belaifafarouk4@gmail.com,1500,2026-01-15,impayée
+FAC-002,Marie Martin,marie@client.fr,2300,2026-02-10,impayée
+FAC-003,Paul Bernard,paul@client.fr,800,2026-03-20,payée
